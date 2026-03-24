@@ -1,0 +1,18 @@
+{
+  "name": "digitalheroes-golf-charity-platform",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.100.0",
+    "next": "^15.5.14",
+    "nodemailer": "^6.10.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "stripe": "^18.5.0",
+    "zod": "^3.25.76"
+  }
+}
